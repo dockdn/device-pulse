@@ -156,3 +156,9 @@ See [IT discovery checklist](docs/IT-DISCOVERY.md). Record answers, owners and f
 
 ## MDM implementation guide
 See [MDM and Pulse](docs/MDM-GUIDE.md) for existing MDM integration, commercial MDM setup, unmanaged agent installation and the limitations of building a full in-house MDM.
+
+## MDM in plain English
+MDM is a central console for enrolling devices, distributing apps and managing policies. If IT already has one, use approved read-only telemetry and deploy Pulse Agent through it if needed. If not, IT can configure a commercial MDM or manually install a signed Kotlin Android agent on approved pilot devices. A full custom MDM is a separate project; Android Management API usage restrictions and enrollment/reset requirements must be reviewed. See the [full MDM guide](docs/MDM-GUIDE.md).
+
+## Pulse Check-in companion
+A tablet-friendly scanner checkout and return station. Employees select themselves from an approved roster integration, select their scanner, and choose a required reason when using a scanner other than their designated asset. Office staff need an authenticated view of current custody and timestamped history. Production requires approved employee roster API, scanner inventory and designated assignments, server-generated timestamps, atomic checkout/return transactions, authorization, audit history and retention. Employee selection alone is not authentication; use approved badge/PIN or supervised kiosk policy. No real employee data in public demo. See [companion specification](docs/CHECK-IN.md).
