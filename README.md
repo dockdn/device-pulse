@@ -153,3 +153,6 @@ No employee activity, shipment data, credentials or real telemetry in this publi
 
 ## Meeting checklist
 See [IT discovery checklist](docs/IT-DISCOVERY.md). Record answers, owners and follow-up actions in an approved private workspace, not this public repository.
+
+## MDM implementation guide
+See [MDM and Pulse](docs/MDM-GUIDE.md) for existing MDM integration, commercial MDM setup, unmanaged agent installation and the limitations of building a full in-house MDM.
